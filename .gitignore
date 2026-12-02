@@ -1,0 +1,23 @@
+# 1. API 金鑰與環境設定檔（避免金鑰外洩）
+.env
+*.key
+
+# 2. 存放公司內部 SOP、IEC 規範、圖面與 3D 檔案的資料夾
+data/
+docs/
+index/
+
+# 3. 常見工程文件與圖檔副檔名（防止誤放進根目錄時被上傳）
+*.pdf
+*.xlsx
+*.pptx
+*.png
+*.jpg
+*.jpeg
+*.stp
+*.igs
+
+# 4. Python 執行時自動產生的暫存與快取檔
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
